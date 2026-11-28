@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2026-11-26",
+  "departamento": "Piura",
+  "hecho": "Inundación por lluvias intensas en el distrito de Piura (17:40). Afectación en nueve (9) centros educativos del distrito. Corte de energía preventivo en 2 alimentadores que afectó a 17500 usuarios. No se reportan daños a la vida y a la salud. EDAN en proceso.",
+  "fuente": "COEN-INDECI, Reporte Complementario N.° 16580 (27 nov 2026, 19:00), con datos de COES Educación y COES Energía y Minas"
+ },
+ {
+  "fecha": "2026-11-26",
+  "departamento": "Piura",
+  "hecho": "Lluvias intensas activan la quebrada Miraflores en Tambo Grande (13:00). Afectación de cuatro (4) centros educativos. Sin acceso a los centros poblados de Sesteadero y Tinajones, sin ruta alterna. No se reportan daños a la vida y a la salud. EDAN en proceso.",
+  "fuente": "COEN-INDECI, Reporte Complementario N.° 16588 (27 nov 2026, 21:10)"
+ },
+ {
   "fecha": "2026-11-13",
   "departamento": "Nacional",
   "hecho": "ENFEN, Comunicado Oficial N.° 20-2026: El Niño costero seguiría con magnitud extraordinaria hasta febrero de 2027 y se debilitaría hasta julio de 2027. Oleajes anómalos más probables en diciembre y enero. Próximo comunicado: 30 nov.",
