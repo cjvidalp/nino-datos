@@ -1,227 +1,227 @@
 [
 {
 "id": "PASCO",
-"media_mm": 116.5,
-"max_mm": 189.4,
-"dia_max_mm": 87.8,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"media_mm": 103.9,
+"max_mm": 156.9,
+"dia_max_mm": 49.6,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "TUMBES",
-"media_mm": 109.2,
-"max_mm": 174.7,
-"dia_max_mm": 67.6,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
-},
-{
-"id": "PIURA",
-"media_mm": 100.6,
-"max_mm": 310.6,
-"dia_max_mm": 156.4,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"media_mm": 102.0,
+"max_mm": 143.4,
+"dia_max_mm": 41.1,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "AMAZONAS",
-"media_mm": 84.1,
-"max_mm": 111.6,
+"media_mm": 90.0,
+"max_mm": 130.0,
 "dia_max_mm": 44.6,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
-},
-{
-"id": "CAJAMARCA",
-"media_mm": 83.7,
-"max_mm": 215.3,
-"dia_max_mm": 69.9,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "CUSCO",
-"media_mm": 81.2,
-"max_mm": 199.1,
-"dia_max_mm": 89.2,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"media_mm": 85.5,
+"max_mm": 211.9,
+"dia_max_mm": 76.3,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
-"id": "HUANUCO",
-"media_mm": 80.4,
-"max_mm": 161.0,
-"dia_max_mm": 66.4,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"id": "CAJAMARCA",
+"media_mm": 77.3,
+"max_mm": 201.2,
+"dia_max_mm": 69.9,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
-"id": "SAN MARTIN",
-"media_mm": 73.4,
-"max_mm": 125.9,
-"dia_max_mm": 32.2,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"id": "PIURA",
+"media_mm": 73.8,
+"max_mm": 182.4,
+"dia_max_mm": 126.6,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "JUNIN",
-"media_mm": 70.4,
-"max_mm": 136.9,
-"dia_max_mm": 59.0,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"media_mm": 73.2,
+"max_mm": 142.2,
+"dia_max_mm": 40.6,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
+},
+{
+"id": "HUANUCO",
+"media_mm": 71.8,
+"max_mm": 153.5,
+"dia_max_mm": 51.2,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
+},
+{
+"id": "SAN MARTIN",
+"media_mm": 70.0,
+"max_mm": 126.3,
+"dia_max_mm": 60.1,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "LORETO",
-"media_mm": 61.0,
-"max_mm": 147.7,
-"dia_max_mm": 83.9,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
-},
-{
-"id": "LA LIBERTAD",
-"media_mm": 55.9,
-"max_mm": 208.6,
-"dia_max_mm": 49.8,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
-},
-{
-"id": "UCAYALI",
-"media_mm": 55.8,
-"max_mm": 173.2,
-"dia_max_mm": 62.1,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
-},
-{
-"id": "ANCASH",
-"media_mm": 52.9,
-"max_mm": 139.3,
-"dia_max_mm": 37.4,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
-},
-{
-"id": "LAMBAYEQUE",
-"media_mm": 50.3,
-"max_mm": 193.0,
-"dia_max_mm": 132.1,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
-},
-{
-"id": "MADRE DE DIOS",
-"media_mm": 50.3,
-"max_mm": 141.5,
-"dia_max_mm": 58.1,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"media_mm": 59.1,
+"max_mm": 167.9,
+"dia_max_mm": 92.4,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "APURIMAC",
-"media_mm": 45.5,
-"max_mm": 69.8,
-"dia_max_mm": 21.1,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"media_mm": 52.9,
+"max_mm": 92.2,
+"dia_max_mm": 24.4,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
+},
+{
+"id": "LA LIBERTAD",
+"media_mm": 49.3,
+"max_mm": 157.8,
+"dia_max_mm": 64.2,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
+},
+{
+"id": "MADRE DE DIOS",
+"media_mm": 48.7,
+"max_mm": 134.2,
+"dia_max_mm": 51.7,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
+},
+{
+"id": "ANCASH",
+"media_mm": 47.3,
+"max_mm": 110.4,
+"dia_max_mm": 44.2,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
+},
+{
+"id": "UCAYALI",
+"media_mm": 46.6,
+"max_mm": 153.3,
+"dia_max_mm": 45.4,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "PUNO",
 "media_mm": 41.3,
-"max_mm": 151.9,
-"dia_max_mm": 53.2,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"max_mm": 150.0,
+"dia_max_mm": 39.6,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "HUANCAVELICA",
-"media_mm": 40.7,
-"max_mm": 75.4,
-"dia_max_mm": 23.4,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
-},
-{
-"id": "AYACUCHO",
-"media_mm": 27.6,
-"max_mm": 64.2,
-"dia_max_mm": 28.3,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"media_mm": 40.2,
+"max_mm": 71.2,
+"dia_max_mm": 18.8,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "LIMA",
-"media_mm": 25.6,
-"max_mm": 93.4,
-"dia_max_mm": 34.2,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"media_mm": 32.4,
+"max_mm": 103.1,
+"dia_max_mm": 47.6,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
+},
+{
+"id": "AYACUCHO",
+"media_mm": 29.5,
+"max_mm": 92.9,
+"dia_max_mm": 40.1,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
+},
+{
+"id": "LAMBAYEQUE",
+"media_mm": 26.0,
+"max_mm": 105.1,
+"dia_max_mm": 73.7,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "AREQUIPA",
-"media_mm": 4.9,
-"max_mm": 34.4,
-"dia_max_mm": 21.8,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"media_mm": 6.7,
+"max_mm": 68.9,
+"dia_max_mm": 24.4,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "ICA",
 "media_mm": 0.7,
-"max_mm": 10.6,
-"dia_max_mm": 2.4,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"max_mm": 10.4,
+"dia_max_mm": 3.1,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "MOQUEGUA",
-"media_mm": 0.4,
-"max_mm": 2.5,
-"dia_max_mm": 1.9,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"media_mm": 0.2,
+"max_mm": 1.5,
+"dia_max_mm": 0.7,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "TACNA",
-"media_mm": 0.3,
-"max_mm": 2.2,
-"dia_max_mm": 1.2,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"media_mm": 0.2,
+"max_mm": 1.2,
+"dia_max_mm": 0.3,
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 },
 {
 "id": "CALLAO",
 "media_mm": 0.0,
 "max_mm": 0.0,
 "dia_max_mm": 0.0,
-"corrida": "2026-12-09 12 UTC",
-"desde": "2026-12-09",
-"hasta": "2026-12-16"
+"corrida": "2026-12-10 12 UTC",
+"desde": "2026-12-10",
+"hasta": "2026-12-17"
 }
 ]
