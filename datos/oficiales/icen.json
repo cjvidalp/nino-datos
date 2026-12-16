@@ -73,13 +73,19 @@
  },
  {
   "mes": "2026-09",
-  "icen": 4.98,
+  "icen": 4.5,
   "categoria": "Cálida Extraordinaria",
   "tipo": "observado"
  },
  {
   "mes": "2026-10",
-  "icen": 5.0,
+  "icen": 5.08,
+  "categoria": "Cálida Extraordinaria",
+  "tipo": "observado"
+ },
+ {
+  "mes": "2026-11",
+  "icen": 5.2,
   "categoria": "Cálida Extraordinaria",
   "tipo": "temporal"
  }

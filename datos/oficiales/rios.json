@@ -2,41 +2,41 @@
  {
   "rio": "Chira (Pte. Sullana)",
   "departamento": "Piura",
-  "anomalia_pct": 3859.04
- },
- {
-  "rio": "Tumbes (El Tigre)",
-  "departamento": "Tumbes",
-  "anomalia_pct": 1936.73
- },
- {
-  "rio": "La Leche (Puchaca)",
-  "departamento": "Lambayeque",
-  "anomalia_pct": 261.03
+  "anomalia_pct": 24090.6
  },
  {
   "rio": "Motupe (Marripón)",
   "departamento": "Lambayeque",
-  "anomalia_pct": 215.92
+  "anomalia_pct": 6217.81
  },
  {
-  "rio": "Pisco",
-  "departamento": "Ica",
-  "anomalia_pct": 25.99
+  "rio": "Tumbes (El Tigre)",
+  "departamento": "Tumbes",
+  "anomalia_pct": 3053.93
+ },
+ {
+  "rio": "La Leche (Puchaca)",
+  "departamento": "Lambayeque",
+  "anomalia_pct": 1362.4
  },
  {
   "rio": "Crisnejas",
   "departamento": "Cajamarca",
-  "anomalia_pct": -35.33
+  "anomalia_pct": 544.8
+ },
+ {
+  "rio": "Pisco",
+  "departamento": "Ica",
+  "anomalia_pct": 275.3
  },
  {
   "rio": "Ramis",
   "departamento": "Puno",
-  "anomalia_pct": -35.48
+  "anomalia_pct": 111.25
  },
  {
   "rio": "Nanay",
   "departamento": "Loreto",
-  "anomalia_pct": -49.0
+  "anomalia_pct": -22.35
  }
 ]

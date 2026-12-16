@@ -1,5 +1,44 @@
 [
  {
+  "numero": 524,
+  "titulo": "Incremento de viento en la sierra sur",
+  "tipo": "viento",
+  "emision": "2026-12-16",
+  "inicio": "2026-12-19",
+  "fin": "2026-12-21",
+  "horas": 71,
+  "nivel": "AMARILLO",
+  "nivel_n": 1,
+  "departamentos": "APURIMAC;AREQUIPA;CUSCO;MOQUEGUA;PUNO;TACNA",
+  "deps_fuente": "SENAMHI: páginas de avisos por departamento (consultadas el 16 dic 2026; filtro comprobado: el aviso 521 de selva sale solo en departamentos de selva, 9 de 9 iguales al 15 dic). Lima incluye Callao: el SENAMHI los agrupa"
+ },
+ {
+  "numero": 523,
+  "titulo": "Llovizna en la costa sur",
+  "tipo": "lluvia",
+  "emision": "2026-12-16",
+  "inicio": "2026-12-18",
+  "fin": "2026-12-20",
+  "horas": 71,
+  "nivel": "NARANJA",
+  "nivel_n": 2,
+  "departamentos": "AREQUIPA;MOQUEGUA;TACNA",
+  "deps_fuente": "SENAMHI: páginas de avisos por departamento (consultadas el 16 dic 2026; filtro comprobado: el aviso 521 de selva sale solo en departamentos de selva, 9 de 9 iguales al 15 dic). Lima incluye Callao: el SENAMHI los agrupa"
+ },
+ {
+  "numero": 522,
+  "titulo": "Precipitaciones en la costa norte y centro; y sierra",
+  "tipo": "lluvia",
+  "emision": "2026-12-16",
+  "inicio": "2026-12-18",
+  "fin": "2026-12-20",
+  "horas": 71,
+  "nivel": "ROJO",
+  "nivel_n": 3,
+  "departamentos": "ANCASH;APURIMAC;AYACUCHO;CAJAMARCA;CUSCO;HUANCAVELICA;HUANUCO;ICA;JUNIN;LA LIBERTAD;LAMBAYEQUE;LIMA;PASCO;PIURA;TUMBES",
+  "deps_fuente": "SENAMHI: páginas de avisos por departamento (consultadas el 16 dic 2026; filtro comprobado: el aviso 521 de selva sale solo en departamentos de selva, 9 de 9 iguales al 15 dic). Lima incluye Callao: el SENAMHI los agrupa"
+ },
+ {
   "numero": 521,
   "titulo": "Incremento de temperatura diurna en la selva",
   "tipo": "calor",
