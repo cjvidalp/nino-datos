@@ -1,5 +1,41 @@
 [
  {
+  "fecha": "2026-12-14",
+  "departamento": "Nacional",
+  "hecho": "ENFEN, Comunicado Oficial N.° 22-2026: la magnitud extraordinaria sin precedentes de El Niño costero podría extenderse hasta marzo de 2027; bajaría a fuerte entre abril y mayo y terminaría entre julio y agosto de 2027. Niño 3.4 seguiría muy fuerte hasta enero. Próximo comunicado: 30 dic.",
+  "fuente": "ENFEN, Comunicado Oficial N.° 22-2026 (14 dic 2026)"
+ },
+ {
+  "fecha": "2026-12-11",
+  "departamento": "Piura",
+  "hecho": "Huaico en el caserío Pampa Verde (Sapillica, Ayabaca): al menos 1 persona fallecida. El jefe del INDECI confirmó el deceso; el COEN informó que se inició la evaluación de daños (EDAN).",
+  "fuente": "La República (11 dic 2026), cita al INDECI y al COEN. Prensa, no reporte oficial"
+ },
+ {
+  "fecha": "2026-12-10",
+  "departamento": "Nacional",
+  "hecho": "NOAA CPC mantiene la advertencia de El Niño: fuerte a muy fuerte probable hasta enero-marzo de 2027 (más de 81 %), luego se debilitaría. Bajó a 1 en 4 la probabilidad de un evento histórico (RONI de +2,5 °C o más) en nov-ene. Próxima discusión: 14 ene 2027.",
+  "fuente": "NOAA CPC, ENSO Diagnostic Discussion (10 dic 2026)"
+ },
+ {
+  "fecha": "2026-11-30",
+  "departamento": "Nacional",
+  "hecho": "ENFEN, Comunicado Oficial N.° 21-2026: la magnitud extraordinaria de El Niño costero continuaría hasta febrero de 2027; luego fuerte hasta mayo y el evento se extendería hasta julio de 2027.",
+  "fuente": "ENFEN, Comunicado Oficial N.° 21-2026 (30 nov 2026)"
+ },
+ {
+  "fecha": "2026-11-26",
+  "departamento": "Piura",
+  "hecho": "Inundación por lluvias intensas en el distrito de Piura (17:40). Afectación en nueve (9) centros educativos del distrito. Corte de energía preventivo en 2 alimentadores que afectó a 17500 usuarios. No se reportan daños a la vida y a la salud. EDAN en proceso.",
+  "fuente": "COEN-INDECI, Reporte Complementario N.° 16580 (27 nov 2026, 19:00), con datos de COES Educación y COES Energía y Minas"
+ },
+ {
+  "fecha": "2026-11-26",
+  "departamento": "Piura",
+  "hecho": "Lluvias intensas activan la quebrada Miraflores en Tambo Grande (13:00). Afectación de cuatro (4) centros educativos. Sin acceso a los centros poblados de Sesteadero y Tinajones, sin ruta alterna. No se reportan daños a la vida y a la salud. EDAN en proceso.",
+  "fuente": "COEN-INDECI, Reporte Complementario N.° 16588 (27 nov 2026, 21:10)"
+ },
+ {
   "fecha": "2026-11-13",
   "departamento": "Nacional",
   "hecho": "ENFEN, Comunicado Oficial N.° 20-2026: El Niño costero seguiría con magnitud extraordinaria hasta febrero de 2027 y se debilitaría hasta julio de 2027. Oleajes anómalos más probables en diciembre y enero. Próximo comunicado: 30 nov.",
