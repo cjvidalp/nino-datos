@@ -100,10 +100,10 @@
  },
  {
   "mes": "2026-10",
-  "pbi": null,
-  "agro": null,
-  "pesca": null,
-  "manufactura": null,
+  "pbi": 1.6,
+  "agro": -9.7,
+  "pesca": -28.7,
+  "manufactura": -2.7,
   "ipc": 5.3,
   "ipc_alimentos": 5.3
  },
