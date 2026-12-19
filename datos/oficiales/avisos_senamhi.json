@@ -1,5 +1,18 @@
 [
  {
+  "numero": 529,
+  "titulo": "Precipitaciones en la costa norte y sierra",
+  "tipo": "lluvia",
+  "emision": "2026-12-19",
+  "inicio": "2026-12-21",
+  "fin": "2026-12-23",
+  "horas": 71,
+  "nivel": "NARANJA",
+  "nivel_n": 2,
+  "departamentos": "ANCASH;APURIMAC;AREQUIPA;AYACUCHO;CAJAMARCA;CUSCO;HUANCAVELICA;HUANUCO;ICA;JUNIN;LA LIBERTAD;LAMBAYEQUE;LIMA;MOQUEGUA;PASCO;PIURA;PUNO;TACNA;TUMBES",
+  "deps_fuente": "SENAMHI: departamentos listados en la tarjeta del aviso (observatorio.senamhi.gob.pe, consultado el 19 dic 2026). Las páginas por departamento ya no filtran; la tarjeta coincide con ellas en 522, 523 y 524 (24 de 24). Nivel en la fuente: Fuerte; equivale a NARANJA (9 de 9 avisos cotejados)"
+ },
+ {
   "numero": 528,
   "titulo": "Lluvia en la selva",
   "tipo": "lluvia",
