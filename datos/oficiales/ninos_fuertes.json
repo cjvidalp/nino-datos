@@ -702,8 +702,15 @@
  {
   "evento": "2026-27",
   "idx": 10,
-  "mes": "nov año 0 (parcial: promedio de 3 semanas al 18 nov, NOAA CPC semanal)",
+  "mes": "nov año 0",
   "fecha": "2026-11",
-  "anom": 5.57
+  "anom": 5.68
+ },
+ {
+  "evento": "2026-27",
+  "idx": 11,
+  "mes": "dic año 0 (parcial: promedio de 2 semanas al 9 dic, NOAA CPC semanal)",
+  "fecha": "2026-12",
+  "anom": 6.4
  }
 ]
