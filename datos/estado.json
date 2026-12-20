@@ -1,21 +1,21 @@
 {
  "lluvia": {
   "archivo": "lluvia_pronostico.json",
-  "dato_al": "2026-12-20T00:00:00",
-  "edad_h": 18.8,
+  "dato_al": "2026-12-20T12:00:00",
+  "edad_h": 8.2,
   "estado": "VIGENTE"
  },
  "mar": {
   "archivo": "mar_anomalia.json",
   "dato_al": "2026-12-19T00:00:00",
-  "edad_h": 42.8,
+  "edad_h": 44.2,
   "estado": "VIGENTE"
  },
  "cpc": {
   "archivo": "noaa_semanal.json",
   "dato_al": "2026-12-14T00:00:00",
-  "edad_h": 162.8,
+  "edad_h": 164.2,
   "estado": "VIGENTE"
  },
- "generado": "2026-12-20 18:48 UTC"
+ "generado": "2026-12-20 20:09 UTC"
 }
