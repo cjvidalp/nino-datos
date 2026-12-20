@@ -2,8 +2,8 @@
  {
   "fecha": "2026-12-16",
   "departamento": "Huancavelica",
-  "hecho": "Deslizamiento en el cerro Aparinacu, sector Quinta Boliviana (distrito de Ascensión): 21 personas fallecidas, 9 lesionadas y 7 desaparecidas; 127 personas damnificadas y 176 afectadas; 34 viviendas destruidas, 5 inhabitables y 65 afectadas; 250 m de vía vecinal afectados (reporte COEN al 19 dic, 15:30 h; EDAN en proceso de actualización). Estado de emergencia por D.S. N.° 160-2026-PCM (17 dic). No está atribuido oficialmente a lluvias: el COER Huancavelica lo vinculó a la rotura de un conducto de agua (vía EFE).",
-  "fuente": "COEN-INDECI, Reporte Complementario N.° 17621 (Reporte N.° 11, 19 dic 2026, 15:30 h); causa: EFE cita al COER Huancavelica"
+  "hecho": "Deslizamiento en el cerro Aparinacu, sector Quinta Boliviana (distrito de Ascensión): 22 personas fallecidas, 9 lesionadas y 7 desaparecidas; 127 personas damnificadas y 176 afectadas; 34 viviendas destruidas, 5 inhabitables y 65 afectadas; 250 m de vía vecinal afectados (reporte COEN con daños al 19 dic, 22:10 h; EDAN en proceso de actualización). Estado de emergencia por D.S. N.° 160-2026-PCM (17 dic). No está atribuido oficialmente a lluvias: el COER Huancavelica lo vinculó a la rotura de un conducto de agua (vía EFE).",
+  "fuente": "COEN-INDECI, Reporte Complementario N.° 17651 (Reporte N.° 15, 20 dic 2026, 11:50 h); causa: EFE cita al COER Huancavelica"
  },
  {
   "fecha": "2026-12-14",
@@ -46,6 +46,12 @@
   "departamento": "Piura",
   "hecho": "Lluvias intensas activan la quebrada Miraflores en Tambo Grande (13:00). Afectación de cuatro (4) centros educativos. Sin acceso a los centros poblados de Sesteadero y Tinajones, sin ruta alterna. No se reportan daños a la vida y a la salud. EDAN en proceso.",
   "fuente": "COEN-INDECI, Reporte Complementario N.° 16588 (27 nov 2026, 21:10)"
+ },
+ {
+  "fecha": "2026-11-26",
+  "departamento": "Piura",
+  "hecho": "Lluvias intensas en el distrito de Castilla (provincia de Piura), sectores El Indio, Los Algarrobos y el aeropuerto: 43 personas damnificadas y 2914 afectadas; 796 viviendas afectadas y 9 inhabitables; 10 establecimientos comerciales afectados. Sin daños a la vida y la salud. EDAN en proceso (balance al 19 dic, 17:00 h). El distrito está en estado de emergencia por peligro inminente ante lluvias asociadas a El Niño 2026-2027 (D.S. N.° 149-2026-PCM).",
+  "fuente": "COEN-INDECI, Reporte Complementario N.° 17647 (Reporte N.° 6, 20 dic 2026, 06:25 h), datos del SINPAD y del COES MINDEF"
  },
  {
   "fecha": "2026-11-13",
