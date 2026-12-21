@@ -1,5 +1,44 @@
 [
  {
+  "numero": 532,
+  "titulo": "Precipitaciones en la costa centro y sur",
+  "tipo": "lluvia",
+  "emision": "2026-12-21",
+  "inicio": "2026-12-23",
+  "fin": "2026-12-25",
+  "horas": 71,
+  "nivel": "ROJO",
+  "nivel_n": 3,
+  "departamentos": "AREQUIPA;AYACUCHO;CALLAO;ICA;LIMA;MOQUEGUA;TACNA",
+  "deps_fuente": "SENAMHI: departamentos listados en la tarjeta del aviso (observatorio.senamhi.gob.pe, consultado el 21 dic 2026). Las páginas por departamento ya no filtran; la tarjeta coincide con ellas en 522, 523 y 524 (24 de 24). Nivel en la fuente: Extrema; equivale a ROJO (9 de 9 avisos cotejados)"
+ },
+ {
+  "numero": 531,
+  "titulo": "Incremento de temperatura nocturna en la costa y sierra (extensión del aviso 526)",
+  "tipo": "calor",
+  "emision": "2026-12-21",
+  "inicio": "2026-12-23",
+  "fin": "2026-12-26",
+  "horas": 95,
+  "nivel": "ROJO",
+  "nivel_n": 3,
+  "departamentos": "AMAZONAS;ANCASH;AREQUIPA;AYACUCHO;CAJAMARCA;CALLAO;HUANCAVELICA;ICA;LA LIBERTAD;LAMBAYEQUE;LIMA;MOQUEGUA;PIURA;PUNO;TACNA;TUMBES",
+  "deps_fuente": "SENAMHI: departamentos listados en la tarjeta del aviso (observatorio.senamhi.gob.pe, consultado el 21 dic 2026). Las páginas por departamento ya no filtran; la tarjeta coincide con ellas en 522, 523 y 524 (24 de 24). Nivel en la fuente: Extrema; equivale a ROJO (9 de 9 avisos cotejados)"
+ },
+ {
+  "numero": 530,
+  "titulo": "Incremento de temperatura diurna en la costa y sierra (extensión del aviso 525)",
+  "tipo": "calor",
+  "emision": "2026-12-21",
+  "inicio": "2026-12-23",
+  "fin": "2026-12-26",
+  "horas": 95,
+  "nivel": "ROJO",
+  "nivel_n": 3,
+  "departamentos": "AMAZONAS;ANCASH;APURIMAC;AREQUIPA;AYACUCHO;CAJAMARCA;CALLAO;CUSCO;HUANCAVELICA;HUANUCO;ICA;JUNIN;LA LIBERTAD;LAMBAYEQUE;LIMA;MOQUEGUA;PASCO;PIURA;PUNO;SAN MARTIN;TACNA;TUMBES",
+  "deps_fuente": "SENAMHI: departamentos listados en la tarjeta del aviso (observatorio.senamhi.gob.pe, consultado el 21 dic 2026). Las páginas por departamento ya no filtran; la tarjeta coincide con ellas en 522, 523 y 524 (24 de 24). Nivel en la fuente: Extrema; equivale a ROJO (9 de 9 avisos cotejados)"
+ },
+ {
   "numero": 529,
   "titulo": "Precipitaciones en la costa norte y sierra",
   "tipo": "lluvia",
