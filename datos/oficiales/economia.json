@@ -1,14 +1,5 @@
 [
  {
-  "mes": "2025-10",
-  "pbi": 4.3,
-  "agro": 3,
-  "pesca": 29.7,
-  "manufactura": 5.8,
-  "ipc": 1.4,
-  "ipc_alimentos": 1.5
- },
- {
   "mes": "2025-11",
   "pbi": 1.6,
   "agro": -0.6,
@@ -24,7 +15,7 @@
   "pesca": 0.9,
   "manufactura": 5.3,
   "ipc": 1.5,
-  "ipc_alimentos": 2
+  "ipc_alimentos": 2.0
  },
  {
   "mes": "2026-01",
@@ -59,7 +50,7 @@
   "agro": 1.5,
   "pesca": 0.1,
   "manufactura": 1.8,
-  "ipc": 4,
+  "ipc": 4.0,
   "ipc_alimentos": 3.8
  },
  {
@@ -77,7 +68,7 @@
   "agro": -5.4,
   "pesca": -51.9,
   "manufactura": -6.1,
-  "ipc": 4,
+  "ipc": 4.0,
   "ipc_alimentos": 3.5
  },
  {
@@ -109,11 +100,20 @@
  },
  {
   "mes": "2026-10",
+  "pbi": 1.6,
+  "agro": -9.7,
+  "pesca": -28.7,
+  "manufactura": -2.7,
+  "ipc": 5.3,
+  "ipc_alimentos": 5.3
+ },
+ {
+  "mes": "2026-11",
   "pbi": null,
   "agro": null,
   "pesca": null,
   "manufactura": null,
-  "ipc": 5.3,
-  "ipc_alimentos": 5.3
+  "ipc": 6.3,
+  "ipc_alimentos": 7.4
  }
 ]
