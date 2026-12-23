@@ -1,5 +1,18 @@
 [
  {
+  "numero": 534,
+  "titulo": "Incremento de viento en la costa centro y sur",
+  "tipo": "viento",
+  "emision": "2026-12-23",
+  "inicio": "2026-12-24",
+  "fin": "2026-12-26",
+  "horas": 61,
+  "nivel": "NARANJA",
+  "nivel_n": 2,
+  "departamentos": "AREQUIPA;CALLAO;ICA;LIMA",
+  "deps_fuente": "SENAMHI: departamentos listados en la tarjeta del aviso (observatorio.senamhi.gob.pe, consultado el 23 dic 2026). Las páginas por departamento ya no filtran; la tarjeta coincide con ellas en 522, 523 y 524 (24 de 24). Nivel en la fuente: Fuerte; equivale a NARANJA (9 de 9 avisos cotejados)"
+ },
+ {
   "numero": 533,
   "titulo": "Precipitaciones en la costa norte y sierra (extensión del aviso 529)",
   "tipo": "lluvia",

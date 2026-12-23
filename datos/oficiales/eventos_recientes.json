@@ -1,9 +1,15 @@
 [
  {
+  "fecha": "2026-12-22",
+  "departamento": "Piura",
+  "hecho": "Derrumbe de una pared de vivienda por las intensas lluvias de la noche del 22 dic en el caserío Santa Cruz (distrito de La Unión, Bajo Piura): 2 niñas fallecidas y su madre herida. El Indeci registra nueve fallecidos por lluvias en la región Piura desde el 26 nov (distritos de Huarmaca, Frías y La Unión).",
+  "fuente": "Jefe del Indeci en Piura, Omar Ramírez, vía TVPerú (medio estatal, 23 dic 2026, 11:17 h); cotejado con Infobae (23 dic). Sin reporte COEN"
+ },
+ {
   "fecha": "2026-12-21",
   "departamento": "Puno",
-  "hecho": "Huaico tras lluvias intensas en el sector Tiuni (Thiuni), km 253 de la carretera Azángaro–Ollachea, Corredor Vial Interoceánico Sur (distrito de San Gabán, provincia de Carabaya), hacia las 23:00 h: 23 personas fallecidas y más de 100 heridas según el MTC; arrastró dos buses interprovinciales y otros vehículos. Tránsito totalmente restringido en la zona de San Gabán. Cifras en actualización; sin reporte COEN con balance consolidado a la fecha.",
-  "fuente": "MTC, nota de prensa (22 dic 2026, 12:17 h): fallecidas y heridas. COEN-INDECI en X (21 dic), vía Andina (22 dic): fecha y causa (lluvias intensas). Hora: Andina"
+  "hecho": "Huaico tras lluvias intensas en el sector Tiuni (Thiuni), km 253 de la carretera Azángaro–Ollachea, Corredor Vial Interoceánico Sur (distrito de San Gabán, provincia de Carabaya), la noche del 21 dic: arrastró dos buses interprovinciales, cinco vehículos particulares y una miniván. Cifras en actualización y sin balance COEN consolidado. 23 dic: 54 personas fallecidas, 60 heridas, 60 desaparecidas, 52 damnificadas y 30 aisladas; 19 viviendas destruidas y 1 inhabitable según el COER Puno (vía TVPerú, 13:21 h). El mismo día la Fiscalía dio como cifra preliminar 32 fallecidas, 60 heridas y 50 desaparecidas (8:20 h). El 22 dic el MTC reportó 23 fallecidas y más de 100 heridas.",
+  "fuente": "COER Puno vía TVPerú (medio estatal, 23 dic 2026, 13:21 h); Ministerio Público, nota de prensa (23 dic, 8:20 h); MTC, nota de prensa (22 dic, 12:17 h); causa: COEN-INDECI en X vía Andina (22 dic)"
  },
  {
   "fecha": "2026-12-16",
