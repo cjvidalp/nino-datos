@@ -1,5 +1,57 @@
 [
  {
+  "numero": 538,
+  "titulo": "Lluvia en la selva",
+  "tipo": "lluvia",
+  "emision": "2026-12-24",
+  "inicio": "2026-12-26",
+  "fin": "2026-12-28",
+  "horas": 71,
+  "nivel": "NARANJA",
+  "nivel_n": 2,
+  "departamentos": "AYACUCHO;CUSCO;HUANUCO;JUNIN;LORETO;MADRE DE DIOS;PASCO;PUNO;SAN MARTIN;UCAYALI",
+  "deps_fuente": "SENAMHI: departamentos de la ficha del aviso, día 1 (observatorio.senamhi.gob.pe, consultado el 24 dic 2026). El listado ya no trae nombres de departamentos. INCOMPLETO: el aviso alcanza 12 departamentos y la ficha del día 1 (26 dic) muestra 10; faltan 2 de los días 27 y 28, sin asignar. Nivel en la fuente: Fuerte (días 27 y 28; día 1 Moderada); equivale a NARANJA"
+ },
+ {
+  "numero": 537,
+  "titulo": "Precipitaciones en la costa centro y sur",
+  "tipo": "lluvia",
+  "emision": "2026-12-24",
+  "inicio": "2026-12-26",
+  "fin": "2026-12-28",
+  "horas": 71,
+  "nivel": "ROJO",
+  "nivel_n": 3,
+  "departamentos": "AREQUIPA;CALLAO;ICA;LIMA;MOQUEGUA;TACNA",
+  "deps_fuente": "SENAMHI: departamentos de la ficha del aviso, día 1 (observatorio.senamhi.gob.pe, consultado el 24 dic 2026). El listado ya no trae nombres de departamentos. INCOMPLETO: el aviso alcanza 7 departamentos y la ficha del día 1 (26 dic) muestra 6; falta 1 de los días 27 y 28, sin asignar. Nivel en la fuente: Extrema; equivale a ROJO"
+ },
+ {
+  "numero": 536,
+  "titulo": "Incremento de temperatura nocturna en la costa y sierra",
+  "tipo": "calor",
+  "emision": "2026-12-24",
+  "inicio": "2026-12-27",
+  "fin": "2026-12-30",
+  "horas": 95,
+  "nivel": "ROJO",
+  "nivel_n": 3,
+  "departamentos": "AMAZONAS;ANCASH;APURIMAC;AREQUIPA;AYACUCHO;CAJAMARCA;CALLAO;CUSCO;HUANCAVELICA;HUANUCO;ICA;JUNIN;LA LIBERTAD;LAMBAYEQUE;LIMA;MOQUEGUA;PASCO;PIURA;PUNO;SAN MARTIN;TACNA;TUMBES",
+  "deps_fuente": "SENAMHI: departamentos de la ficha del aviso, día 1 (observatorio.senamhi.gob.pe, consultado el 24 dic 2026). El listado ya no trae nombres de departamentos. El día 1 (27 dic) muestra los 22 departamentos del total del aviso: lista completa. Nivel en la fuente: Extrema; equivale a ROJO"
+ },
+ {
+  "numero": 535,
+  "titulo": "Incremento de temperatura diurna en la costa y sierra",
+  "tipo": "calor",
+  "emision": "2026-12-24",
+  "inicio": "2026-12-27",
+  "fin": "2026-12-30",
+  "horas": 95,
+  "nivel": "ROJO",
+  "nivel_n": 3,
+  "departamentos": "ANCASH;APURIMAC;AREQUIPA;AYACUCHO;CAJAMARCA;CALLAO;CUSCO;HUANCAVELICA;ICA;JUNIN;LA LIBERTAD;LAMBAYEQUE;LIMA;MOQUEGUA;PASCO;PIURA;PUNO;TUMBES",
+  "deps_fuente": "SENAMHI: departamentos de la ficha del aviso, día 1 (observatorio.senamhi.gob.pe, consultado el 24 dic 2026). El listado ya no trae nombres de departamentos. El día 1 (27 dic) muestra los 18 departamentos del total del aviso: lista completa. Nivel en la fuente: Extrema; equivale a ROJO"
+ },
+ {
   "numero": 534,
   "titulo": "Incremento de viento en la costa centro y sur",
   "tipo": "viento",

@@ -1,5 +1,11 @@
 [
  {
+  "fecha": "2026-12-23",
+  "departamento": "Lima",
+  "hecho": "Huaico por lluvias intensas en el distrito de Sayán (provincia de Huaura), la noche del 23 dic (~19:00 h): afectó la vía nacional PE-18; tránsito interrumpido en el tramo Churín–Oyón, sector Tectahuayin (km 116+660 a km 116+690). Sin personas afectadas en su salud; gobierno local ejecuta la EDAN.",
+  "fuente": "COEN-INDECI, post en Facebook embebido en El Comercio (24 dic 2026, 10:25 h); hora y salud: El Comercio"
+ },
+ {
   "fecha": "2026-12-22",
   "departamento": "Piura",
   "hecho": "Derrumbe de una pared de vivienda por las intensas lluvias de la noche del 22 dic en el caserío Santa Cruz (distrito de La Unión, Bajo Piura): 2 niñas fallecidas y su madre herida. El Indeci registra nueve fallecidos por lluvias en la región Piura desde el 26 nov (distritos de Huarmaca, Frías y La Unión).",
@@ -8,8 +14,8 @@
  {
   "fecha": "2026-12-21",
   "departamento": "Puno",
-  "hecho": "Huaico tras lluvias intensas en el sector Tiuni (Thiuni), km 253 de la carretera Azángaro–Ollachea, Corredor Vial Interoceánico Sur (distrito de San Gabán, provincia de Carabaya), la noche del 21 dic: arrastró dos buses interprovinciales, cinco vehículos particulares y una miniván. Cifras en actualización y sin balance COEN consolidado. 23 dic: 54 personas fallecidas, 60 heridas, 60 desaparecidas, 52 damnificadas y 30 aisladas; 19 viviendas destruidas y 1 inhabitable según el COER Puno (vía TVPerú, 13:21 h). El mismo día la Fiscalía dio como cifra preliminar 32 fallecidas, 60 heridas y 50 desaparecidas (8:20 h). El 22 dic el MTC reportó 23 fallecidas y más de 100 heridas.",
-  "fuente": "COER Puno vía TVPerú (medio estatal, 23 dic 2026, 13:21 h); Ministerio Público, nota de prensa (23 dic, 8:20 h); MTC, nota de prensa (22 dic, 12:17 h); causa: COEN-INDECI en X vía Andina (22 dic)"
+  "hecho": "Huaico tras lluvias intensas en el sector Tiuni (Thiuni), km 253 de la carretera Azángaro–Ollachea, Corredor Vial Interoceánico Sur (distrito de San Gabán, provincia de Carabaya), la noche del 21 dic (~23:30 h): sepultó dos buses interprovinciales y cinco vehículos particulares. 24 dic: 61 cadáveres rescatados, 59 personas lesionadas y 60 desaparecidas según reporte del COEN-INDECI (vía El Comercio, 10:25 h; América TV da la misma cifra oficial de fallecidos y desaparecidos). Cifras en actualización. 23 dic: 54 fallecidos, 60 heridos y 60 desaparecidos según el COER Puno (vía TVPerú); 19 viviendas destruidas y 1 inhabitable. El 23 dic la Fiscalía dio 32 fallecidas como cifra preliminar y el 22 dic el MTC, 23.",
+  "fuente": "COEN-INDECI, reporte del 24 dic 2026 vía El Comercio (24 dic, 10:25 h; sin PDF: portal COEN inaccesible); cotejo América TV (24 dic, 8:57 h); COER Puno vía TVPerú (23 dic, 13:21 h); Ministerio Público (23 dic); MTC (22 dic)"
  },
  {
   "fecha": "2026-12-16",
