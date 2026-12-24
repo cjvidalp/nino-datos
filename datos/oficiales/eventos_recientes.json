@@ -1,5 +1,77 @@
 [
  {
+  "fecha": "2026-12-23",
+  "departamento": "Lima",
+  "hecho": "Huaico por lluvias intensas en el distrito de Sayán (provincia de Huaura), la noche del 23 dic (~19:00 h): afectó la vía nacional PE-18; tránsito interrumpido en el tramo Churín–Oyón, sector Tectahuayin (km 116+660 a km 116+690). Sin personas afectadas en su salud; gobierno local ejecuta la EDAN.",
+  "fuente": "COEN-INDECI, post en Facebook embebido en El Comercio (24 dic 2026, 10:25 h); hora y salud: El Comercio"
+ },
+ {
+  "fecha": "2026-12-22",
+  "departamento": "Piura",
+  "hecho": "Derrumbe de una pared de vivienda por las intensas lluvias de la noche del 22 dic en el caserío Santa Cruz (distrito de La Unión, Bajo Piura): 2 niñas fallecidas y su madre herida. El Indeci registra nueve fallecidos por lluvias en la región Piura desde el 26 nov (distritos de Huarmaca, Frías y La Unión).",
+  "fuente": "Jefe del Indeci en Piura, Omar Ramírez, vía TVPerú (medio estatal, 23 dic 2026, 11:17 h); cotejado con Infobae (23 dic). Sin reporte COEN"
+ },
+ {
+  "fecha": "2026-12-21",
+  "departamento": "Puno",
+  "hecho": "Huaico tras lluvias intensas en el sector Tiuni (Thiuni), km 253 de la carretera Azángaro–Ollachea, Corredor Vial Interoceánico Sur (distrito de San Gabán, provincia de Carabaya), la noche del 21 dic (~23:30 h): sepultó dos buses interprovinciales y cinco vehículos particulares. 24 dic: 61 cadáveres rescatados, 59 personas lesionadas y 60 desaparecidas según reporte del COEN-INDECI (vía El Comercio, 10:25 h; América TV da la misma cifra oficial de fallecidos y desaparecidos). Cifras en actualización. 23 dic: 54 fallecidos, 60 heridos y 60 desaparecidos según el COER Puno (vía TVPerú); 19 viviendas destruidas y 1 inhabitable. El 23 dic la Fiscalía dio 32 fallecidas como cifra preliminar y el 22 dic el MTC, 23.",
+  "fuente": "COEN-INDECI, reporte del 24 dic 2026 vía El Comercio (24 dic, 10:25 h; sin PDF: portal COEN inaccesible); cotejo América TV (24 dic, 8:57 h); COER Puno vía TVPerú (23 dic, 13:21 h); Ministerio Público (23 dic); MTC (22 dic)"
+ },
+ {
+  "fecha": "2026-12-16",
+  "departamento": "Huancavelica",
+  "hecho": "Deslizamiento en el cerro Aparinacu, sector Quinta Boliviana (distrito de Ascensión): 22 personas fallecidas, 9 lesionadas y 7 desaparecidas; 127 personas damnificadas y 176 afectadas; 34 viviendas destruidas, 5 inhabitables y 65 afectadas; 250 m de vía vecinal afectados (reporte COEN con daños al 19 dic, 22:10 h; EDAN en proceso de actualización). Estado de emergencia por D.S. N.° 160-2026-PCM (17 dic). No está atribuido oficialmente a lluvias: el COER Huancavelica lo vinculó a la rotura de un conducto de agua (vía EFE).",
+  "fuente": "COEN-INDECI, Reporte Complementario N.° 17651 (Reporte N.° 15, 20 dic 2026, 11:50 h); causa: EFE cita al COER Huancavelica"
+ },
+ {
+  "fecha": "2026-12-14",
+  "departamento": "Nacional",
+  "hecho": "ENFEN, Comunicado Oficial N.° 22-2026: la magnitud extraordinaria sin precedentes de El Niño costero podría extenderse hasta marzo de 2027; bajaría a fuerte entre abril y mayo y terminaría entre julio y agosto de 2027. Niño 3.4 seguiría muy fuerte hasta enero. Próximo comunicado: 30 dic.",
+  "fuente": "ENFEN, Comunicado Oficial N.° 22-2026 (14 dic 2026)"
+ },
+ {
+  "fecha": "2026-12-11",
+  "departamento": "Piura",
+  "hecho": "Huaico en el caserío Pampa Verde (Sapillica, Ayabaca): al menos 1 persona fallecida. El jefe del INDECI confirmó el deceso; el COEN informó que se inició la evaluación de daños (EDAN).",
+  "fuente": "La República (11 dic 2026), cita al INDECI y al COEN. Prensa, no reporte oficial"
+ },
+ {
+  "fecha": "2026-12-10",
+  "departamento": "Nacional",
+  "hecho": "NOAA CPC mantiene la advertencia de El Niño: fuerte a muy fuerte probable hasta enero-marzo de 2027 (más de 81 %), luego se debilitaría. Bajó a 1 en 4 la probabilidad de un evento histórico (RONI de +2,5 °C o más) en nov-ene. Próxima discusión: 14 ene 2027.",
+  "fuente": "NOAA CPC, ENSO Diagnostic Discussion (10 dic 2026)"
+ },
+ {
+  "fecha": "2026-12-06",
+  "departamento": "Cajamarca",
+  "hecho": "Lluvias intensas en el sector Cruz Verde, localidad de Agua Sucia (distrito de Nanchoc, provincia de San Miguel): 166 personas afectadas y 13 damnificadas; 78 viviendas afectadas, 4 destruidas y 3 inhabitables; 1 establecimiento de salud afectado; 1100 m de vía urbana destruida, 500,2 m afectada y 2 puentes vehiculares afectados. Sin daños a la vida y la salud. El distrito está en estado de emergencia por peligro inminente ante lluvias asociadas a El Niño 2026-2027 (D.S. N.° 149-2026-PCM).",
+  "fuente": "COEN-INDECI, Informe de Emergencia N.° 2726 (Informe N.° 2, 19 dic 2026, 17:15 h), datos del SINPAD"
+ },
+ {
+  "fecha": "2026-11-30",
+  "departamento": "Nacional",
+  "hecho": "ENFEN, Comunicado Oficial N.° 21-2026: la magnitud extraordinaria de El Niño costero continuaría hasta febrero de 2027; luego fuerte hasta mayo y el evento se extendería hasta julio de 2027.",
+  "fuente": "ENFEN, Comunicado Oficial N.° 21-2026 (30 nov 2026)"
+ },
+ {
+  "fecha": "2026-11-26",
+  "departamento": "Piura",
+  "hecho": "Inundación por lluvias intensas en el distrito de Piura (17:40). Afectación en nueve (9) centros educativos del distrito. Corte de energía preventivo en 2 alimentadores que afectó a 17500 usuarios. No se reportan daños a la vida y a la salud. EDAN en proceso.",
+  "fuente": "COEN-INDECI, Reporte Complementario N.° 16580 (27 nov 2026, 19:00), con datos de COES Educación y COES Energía y Minas"
+ },
+ {
+  "fecha": "2026-11-26",
+  "departamento": "Piura",
+  "hecho": "Lluvias intensas activan la quebrada Miraflores en Tambo Grande (13:00). Afectación de cuatro (4) centros educativos. Sin acceso a los centros poblados de Sesteadero y Tinajones, sin ruta alterna. No se reportan daños a la vida y a la salud. EDAN en proceso.",
+  "fuente": "COEN-INDECI, Reporte Complementario N.° 16588 (27 nov 2026, 21:10)"
+ },
+ {
+  "fecha": "2026-11-26",
+  "departamento": "Piura",
+  "hecho": "Lluvias intensas en el distrito de Castilla (provincia de Piura), sectores El Indio, Los Algarrobos y el aeropuerto: 43 personas damnificadas y 2914 afectadas; 796 viviendas afectadas y 9 inhabitables; 10 establecimientos comerciales afectados. Sin daños a la vida y la salud. EDAN en proceso (balance al 19 dic, 17:00 h). El distrito está en estado de emergencia por peligro inminente ante lluvias asociadas a El Niño 2026-2027 (D.S. N.° 149-2026-PCM).",
+  "fuente": "COEN-INDECI, Reporte Complementario N.° 17647 (Reporte N.° 6, 20 dic 2026, 06:25 h), datos del SINPAD y del COES MINDEF"
+ },
+ {
   "fecha": "2026-11-13",
   "departamento": "Nacional",
   "hecho": "ENFEN, Comunicado Oficial N.° 20-2026: El Niño costero seguiría con magnitud extraordinaria hasta febrero de 2027 y se debilitaría hasta julio de 2027. Oleajes anómalos más probables en diciembre y enero. Próximo comunicado: 30 nov.",
