@@ -1,5 +1,18 @@
 [
  {
+  "numero": 539,
+  "titulo": "Incremento de viento en la costa centro y sur (extensión del aviso 534)",
+  "tipo": "viento",
+  "emision": "2026-12-25",
+  "inicio": "2026-12-27",
+  "fin": "2026-12-29",
+  "horas": 71,
+  "nivel": "AMARILLO",
+  "nivel_n": 1,
+  "departamentos": "AREQUIPA;CALLAO;ICA;LIMA;MOQUEGUA",
+  "deps_fuente": "SENAMHI: departamentos de la ficha del aviso, día 1 (observatorio.senamhi.gob.pe, consultado el 25 dic 2026). El día 1 (27 dic) muestra los 5 departamentos del total del aviso: lista completa. Nivel en la fuente: Moderada; equivale a AMARILLO"
+ },
+ {
   "numero": 538,
   "titulo": "Lluvia en la selva",
   "tipo": "lluvia",
