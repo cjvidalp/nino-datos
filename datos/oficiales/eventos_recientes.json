@@ -1,6 +1,18 @@
 [
  {
   "fecha": "2026-12-26",
+  "departamento": "Piura",
+  "hecho": "Crecida del río Chira por lluvias extremas: 1839,90 m³/s a las 12:00 h en la estación hidrológica Puente Simón Rodríguez, por encima del umbral rojo y con tendencia ascendente. El río Piura registró 722,64 m³/s a las 10:00 h y 677,03 m³/s a las 12:00 h en la estación Puente Ñácara (umbral amarillo). Chulucanas acumuló 159,8 mm de lluvia entre las 7:00 h del 25 y las 7:00 h del 26 dic.",
+  "fuente": "SENAMHI, nota de prensa (gob.pe, 26 dic 2026, 16:13 h); Puente Ñácara 10:00 h: Comunicado N.° 6 de la Dirección Zonal 1 Piura–Tumbes del SENAMHI (gob.pe, 26 dic 2026, 14:20 h)"
+ },
+ {
+  "fecha": "2026-12-26",
+  "departamento": "Tumbes",
+  "hecho": "Crecida del río Tumbes por lluvias extremas: caudal cercano a 1400 m³/s en la estación hidrológica El Tigre en las primeras horas de la mañana; 1049,87 m³/s a las 12:00 h y luego 755,77 m³/s (umbral amarillo). Rica Playa acumuló 120,6 mm de lluvia entre las 7:00 h del 25 y las 7:00 h del 26 dic.",
+  "fuente": "SENAMHI, nota de prensa (gob.pe, 26 dic 2026, 16:13 h)"
+ },
+ {
+  "fecha": "2026-12-26",
   "departamento": "Arequipa",
   "hecho": "El INDECI coordina el traslado por vía aérea (FAP) de donaciones del sector privado para la población damnificada y afectada por las intensas lluvias en el distrito de Atico (provincia de Caravelí): 3000 unidades de bebida rehidratante, 3000 conservas de pechuga de pollo, 500 paquetes de galletas y 750 unidades de agua de 3 litros. La nota no da cifras de daños ni fecha de las lluvias.",
   "fuente": "INDECI, Nota de prensa N.° 332-2026-INDECI (gob.pe, 26 dic 2026, 11:10 h)"
@@ -10,6 +22,24 @@
   "departamento": "Lima",
   "hecho": "Huaico por lluvias intensas en el sector Gratón Túnel (distrito de San Mateo, provincia de Huarochirí), el 24 dic entre las 18:00 y 19:00 h: interrumpe la Carretera Central (PE-22) entre el puente Ricardo Palma y La Oroya (km 95.8 y 99). Maquinaria pesada en limpieza; tránsito restringido.",
   "fuente": "COEN-INDECI, post en X embebido en El Comercio (25 dic 2026, 11:11 h); hora: El Comercio"
+ },
+ {
+  "fecha": "2026-12-23",
+  "departamento": "Arequipa",
+  "hecho": "Lluvias desde la madrugada del 23 dic activaron quebradas, huaicos y caída de rocas en la Panamericana Sur (PE-1S), tramo Atico–Ocoña. Mayores daños en el sector Quebrada Honda, km 722 a 742, con daños en la calzada. Inundaciones en viviendas de Atico Pueblo y La Florida (distrito de Atico). Al 25 dic, tránsito restringido y sin fecha de reapertura total. La nota no da cifras de personas afectadas.",
+  "fuente": "SENAMHI-MINAM, nota de prensa (gob.pe, 25 dic 2026, 18:39 h)"
+ },
+ {
+  "fecha": "2026-12-23",
+  "departamento": "Apurímac",
+  "hecho": "Entre el 15 y el 23 dic, afectaciones en la actividad agropecuaria en las provincias de Aymaraes, Chincheros, Grau y Cotabambas, con pérdidas de animales menores y ovinos. Cultivos afectados citados: maíz, papa, haba, olluco, cebada, avena y palto (para Apurímac y Cusco). La nota trata de lluvias intensas y granizadas; no da cifras ni la causa de cada caso.",
+  "fuente": "SENAMHI, nota de prensa (gob.pe, 27 dic 2026, 17:00 h)"
+ },
+ {
+  "fecha": "2026-12-23",
+  "departamento": "Cusco",
+  "hecho": "Entre el 15 y el 23 dic, daños y posibles impactos en cultivos en las provincias de Anta, Chumbivilcas, La Convención y Quispicanchi. La nota trata de lluvias intensas y granizadas; no da cifras ni la causa de cada caso.",
+  "fuente": "SENAMHI, nota de prensa (gob.pe, 27 dic 2026, 17:00 h)"
  },
  {
   "fecha": "2026-12-23",
