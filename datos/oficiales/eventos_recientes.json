@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2026-12-29",
+  "departamento": "La Libertad",
+  "hecho": "El INDECI envía al Gobierno Regional de La Libertad donaciones del sector privado (Hombro a Hombro) para la población afectada por las lluvias intensas en el distrito de Chicama: 200 canastas de alimentos y 3000 botellas de agua de 3 litros, por vía terrestre con apoyo del PMA. La nota no da cifras de daños; la fecha es la de la nota.",
+  "fuente": "INDECI, Nota de prensa N.° 336-2026-INDECI (gob.pe, 29 dic 2026, 13:48 h)"
+ },
+ {
+  "fecha": "2026-12-28",
+  "departamento": "Tacna",
+  "hecho": "La estación Jorge Basadre (ciudad de Tacna) registró 11 mm el 26 dic, 11,1 mm el 27 y 8,8 mm el 28: 30,9 mm en 72 horas. En lo que va de diciembre la ciudad acumula 55 mm; lo normal es 25 mm al año. Las lluvias convirtieron en ríos las avenidas, dañaron vías urbanas y causaron daños en viviendas por filtraciones (sin cifra de viviendas).",
+  "fuente": "SENAMHI-MINAM, nota de prensa (gob.pe, 29 dic 2026, 14:25 h)"
+ },
+ {
   "fecha": "2026-12-28",
   "departamento": "Piura",
   "hecho": "El INDECI entregó donaciones del sector privado (Hombro a Hombro) a familias damnificadas y afectadas por las lluvias intensas en el distrito de Tambogrande: 90 canastas de alimentos y 576 botellas de agua de 3 litros. Se instalaron dos albergues: \"Teatro Municipal\" y \"Los Almendros\". La nota no da cifras de daños ni la fecha de la entrega; la fecha es la de la nota.",
@@ -22,6 +34,12 @@
   "departamento": "Arequipa",
   "hecho": "El INDECI coordina el traslado por vía aérea (FAP) de donaciones del sector privado para la población damnificada y afectada por las intensas lluvias en el distrito de Atico (provincia de Caravelí): 3000 unidades de bebida rehidratante, 3000 conservas de pechuga de pollo, 500 paquetes de galletas y 750 unidades de agua de 3 litros. La nota no da cifras de daños ni fecha de las lluvias.",
   "fuente": "INDECI, Nota de prensa N.° 332-2026-INDECI (gob.pe, 26 dic 2026, 11:10 h)"
+ },
+ {
+  "fecha": "2026-12-24",
+  "departamento": "Lima",
+  "hecho": "Lluvias de umbral extremadamente lluvioso en las cuencas altas del Rímac y el Chillón: estación Río Blanco (Huarochirí) 40,1 mm, el mayor acumulado del periodo 21 a 27 dic; San Mateo de Huanchor 32,5 mm, récord de precipitación; Huaros (Canta) 28,7 mm. Yantac (Junín, cabecera del Mantaro) 24,8 mm.",
+  "fuente": "SENAMHI-MINAM, nota de prensa (gob.pe, 29 dic 2026, 16:20 h)"
  },
  {
   "fecha": "2026-12-24",

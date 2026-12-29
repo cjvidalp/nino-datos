@@ -1,5 +1,44 @@
 [
  {
+  "numero": 547,
+  "titulo": "Incremento de temperatura nocturna en la costa y sierra (extensión del aviso 536)",
+  "tipo": "calor",
+  "emision": "2026-12-29",
+  "inicio": "2026-12-31",
+  "fin": "2027-01-03",
+  "horas": 95,
+  "nivel": "ROJO",
+  "nivel_n": 3,
+  "departamentos": "AMAZONAS;ANCASH;AREQUIPA;AYACUCHO;CAJAMARCA;CALLAO;HUANCAVELICA;HUANUCO;ICA;JUNIN;LA LIBERTAD;LAMBAYEQUE;LIMA;PASCO;PIURA;SAN MARTIN;TUMBES",
+  "deps_fuente": "SENAMHI: departamentos de la ficha del aviso, día 1 (observatorio.senamhi.gob.pe, consultado el 29 dic 2026). El día 1 (31 dic) muestra los 17 departamentos del total del aviso: lista completa. Nivel en la fuente: Extrema; equivale a ROJO"
+ },
+ {
+  "numero": 546,
+  "titulo": "Incremento de temperatura diurna en la costa y sierra (extensión del aviso 535)",
+  "tipo": "calor",
+  "emision": "2026-12-29",
+  "inicio": "2026-12-31",
+  "fin": "2027-01-03",
+  "horas": 95,
+  "nivel": "ROJO",
+  "nivel_n": 3,
+  "departamentos": "ANCASH;APURIMAC;AREQUIPA;AYACUCHO;CAJAMARCA;CALLAO;CUSCO;HUANCAVELICA;ICA;JUNIN;LA LIBERTAD;LAMBAYEQUE;LIMA;MOQUEGUA;PIURA;PUNO;TACNA;TUMBES",
+  "deps_fuente": "SENAMHI: departamentos de la ficha del aviso, día 1 (observatorio.senamhi.gob.pe, consultado el 29 dic 2026). El día 1 (31 dic) muestra los 18 departamentos del total del aviso: lista completa. Nivel en la fuente: Extrema; equivale a ROJO"
+ },
+ {
+  "numero": 545,
+  "titulo": "Precipitaciones en la costa norte y centro y la sierra (actualización del aviso 544)",
+  "tipo": "lluvia",
+  "emision": "2026-12-29",
+  "inicio": "2026-12-30",
+  "fin": "2027-01-01",
+  "horas": 71,
+  "nivel": "ROJO",
+  "nivel_n": 3,
+  "departamentos": "ANCASH;APURIMAC;AREQUIPA;AYACUCHO;CAJAMARCA;CUSCO;HUANCAVELICA;HUANUCO;JUNIN;LA LIBERTAD;LAMBAYEQUE;LIMA;PASCO;PIURA;PUNO;TUMBES",
+  "deps_fuente": "SENAMHI: departamentos de la ficha del aviso, día 1 (observatorio.senamhi.gob.pe, consultado el 29 dic 2026). El día 1 (30 dic) muestra los 16 departamentos del total del aviso: lista completa. Nivel en la fuente: Extrema; equivale a ROJO"
+ },
+ {
   "numero": 544,
   "titulo": "Precipitaciones en la costa norte y centro y la sierra",
   "tipo": "lluvia",
