@@ -2,51 +2,51 @@
  {
   "id": "tmax_costa",
   "indicador": "Anomalía de temperatura máxima, litoral (promedio)",
-  "valor": 5.5,
+  "valor": 5.2,
   "unidad": "°C",
-  "periodo": "1-10 dic 2026"
+  "periodo": "21-28 dic 2026"
  },
  {
   "id": "tmin_costa",
   "indicador": "Anomalía de temperatura mínima, litoral (promedio)",
-  "valor": 6.3,
+  "valor": 6.0,
   "unidad": "°C",
-  "periodo": "1-10 dic 2026"
+  "periodo": "21-28 dic 2026"
  },
  {
   "id": "tmax_centro",
   "indicador": "Mayor anomalía de temperatura máxima citada, costa centro (Campo de Marte, Lima)",
   "valor": 9.0,
   "unidad": "°C",
-  "periodo": "1-10 dic 2026"
+  "periodo": "1-10 dic 2026 · informe técnico ENFEN N.° 22 (el N.° 23 no cita estaciones de la costa centro)"
  },
  {
   "id": "atsm_paita",
   "indicador": "Anomalía mensual del mar en estación costera de Chicama (litoral norte)",
-  "valor": 10.6,
+  "valor": 11.1,
   "unidad": "°C",
-  "periodo": "dic 2026 (en lo que va del mes) · informe técnico ENFEN N.° 22 (datos al 11 dic)"
+  "periodo": "dic 2026 (en lo que va del mes) · informe técnico ENFEN N.° 23 (datos al 29 dic)"
  },
  {
   "id": "nivel_mar",
-  "indicador": "Anomalía del nivel del mar, del ecuador a 15°S (franja 60 mn), superior a",
+  "indicador": "Anomalía del nivel del mar al norte de 10°S (franja 60 mn), superior a",
   "valor": 50,
   "unidad": "cm",
-  "periodo": "fines de nov 2026"
+  "periodo": "dic 2026"
  },
  {
   "id": "ola_calor",
   "indicador": "Franja de 150 mn entre 4°S y 18,5°S en ola de calor marina",
   "valor": 100,
   "unidad": "%",
-  "periodo": "8 dic 2026"
+  "periodo": "26 dic 2026"
  },
  {
   "id": "embalses",
-  "indicador": "Capacidad hidráulica nacional almacenada",
-  "valor": 51.1,
+  "indicador": "Capacidad útil almacenada en los principales embalses del país",
+  "valor": 50.6,
   "unidad": "%",
-  "periodo": "11 dic 2026"
+  "periodo": "29 dic 2026"
  },
  {
   "id": "record_tumbes",
