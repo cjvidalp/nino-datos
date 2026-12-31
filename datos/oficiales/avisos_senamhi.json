@@ -1,5 +1,18 @@
 [
  {
+  "numero": 549,
+  "titulo": "Precipitaciones en la costa norte y centro y la sierra",
+  "tipo": "lluvia",
+  "emision": "2026-12-31",
+  "inicio": "2027-01-02",
+  "fin": "2027-01-03",
+  "horas": 47,
+  "nivel": "ROJO",
+  "nivel_n": 3,
+  "departamentos": "AMAZONAS;ANCASH;APURIMAC;AYACUCHO;CAJAMARCA;CUSCO;HUANCAVELICA;HUANUCO;JUNIN;LA LIBERTAD;LAMBAYEQUE;LIMA;PASCO;PIURA;PUNO;TUMBES",
+  "deps_fuente": "SENAMHI: departamentos de la ficha del aviso, día 1 (observatorio.senamhi.gob.pe, consultado el 31 dic 2026). INCOMPLETO: el aviso alcanza 17 departamentos y la ficha del día 1 (2 ene) muestra 16; falta 1 del día 3 ene, sin asignar. Nivel en la fuente: Extrema; equivale a ROJO"
+ },
+ {
   "numero": 548,
   "titulo": "Precipitaciones en la costa sur (extensión del aviso 542)",
   "tipo": "lluvia",

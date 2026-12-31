@@ -1,5 +1,41 @@
 [
  {
+  "fecha": "2026-12-31",
+  "departamento": "Lima",
+  "hecho": "Huaico por la activación de la quebrada Cahua alcanzó el puente Cahua (distrito de Manas, provincia de Cajatambo), tramo Pativilca–Pamplona: tránsito interrumpido. La nota no indica la hora del huaico.",
+  "fuente": "MTC-Provías Nacional, nota de prensa (gob.pe, 31 dic 2026, 11:08 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "Piura",
+  "hecho": "Acumulación de agua en las inmediaciones del aeropuerto de Piura tras las lluvias de las últimas horas: el MTC desplegó siete motobombas. El aeropuerto sigue operando con normalidad.",
+  "fuente": "MTC, nota de prensa (gob.pe, 31 dic 2026, 10:17 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "San Martín",
+  "hecho": "Puente modular Crisnejas (km 305+300, tramo Huacrachuco–Uchiza, PE-12A): pérdida de la plataforma de acceso por las intensas lluvias. Pase restringido para vehículos livianos; carga pesada por un pase provisional en el cauce del río. Puente Esperanza con asentamiento de un estribo.",
+  "fuente": "MTC-Provías Nacional, nota de prensa (gob.pe, 31 dic 2026, 14:51 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "Arequipa",
+  "hecho": "El MTC liberó el bloqueo de la carretera en el tramo Ocoña–La Planchada (km 763+500) para vehículos livianos varados. Quebrada Honda sigue como el punto más crítico, con tres frentes que requieren voladura.",
+  "fuente": "MTC, nota de prensa (gob.pe, 31 dic 2026, 14:35 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "La Libertad",
+  "hecho": "El INDECI entregó 5 toneladas de bienes de ayuda humanitaria alimentarios (200 canastas y 1000 botellas de agua de 3 litros) para las familias damnificadas y afectadas por la inundación del 27 dic en el distrito de Chicama.",
+  "fuente": "INDECI, Nota de prensa N.° 338-2026-INDECI (gob.pe, 31 dic 2026, 14:43 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "Moquegua",
+  "hecho": "Daños estructurales en la plataforma asfáltica de la carretera Costanera Norte, km 222+500 (sector Fundición Ilo, distrito de Pacocha), con riesgo de hundimiento y colapso del carril derecho: se restringe la carga pesada y se mantiene pase restringido de vehículos menores. La nota no indica la causa.",
+  "fuente": "MTC-Provías Nacional, nota de prensa (gob.pe, 31 dic 2026, 15:04 h)"
+ },
+ {
   "fecha": "2026-12-30",
   "departamento": "Nacional",
   "hecho": "ENFEN, Comunicado Oficial N.° 23-2026 (Alerta de El Niño Costero): el calentamiento del mar frente a la costa sigue superando los registros históricos. El Niño costero alcanzaría en el verano una intensidad superior a la de otros eventos extraordinarios; desde abril variaría de extraordinario a fuerte y terminaría entre julio y agosto de 2027. Niño 3.4 seguiría muy fuerte hasta enero y fuerte en febrero. Prevé lluvias muy superiores a lo normal en gran parte de la vertiente occidental, con nuevos récords próximos a los 300 mm en la costa norte, y temperaturas próximas a 40 °C de día en la costa norte. Próximo comunicado: viernes 15 ene 2027.",
