@@ -1,43 +1,36 @@
 [
  {
-  "mes": "2026-12",
-  "etiqueta": "Dic",
-  "nino12_extraordinario": 100,
-  "nino12_fuerte": 0,
-  "nino34_muy_fuerte": 97
- },
- {
   "mes": "2027-01",
   "etiqueta": "Ene",
-  "nino12_extraordinario": 93,
-  "nino12_fuerte": 7,
+  "nino12_extraordinario": 100,
+  "nino12_fuerte": 0,
   "nino34_muy_fuerte": 80
  },
  {
   "mes": "2027-02",
   "etiqueta": "Feb",
-  "nino12_extraordinario": 65,
-  "nino12_fuerte": 34,
+  "nino12_extraordinario": 60,
+  "nino12_fuerte": 40,
   "nino34_muy_fuerte": 45
  },
  {
   "mes": "2027-03",
   "etiqueta": "Mar",
   "nino12_extraordinario": 48,
-  "nino12_fuerte": 48,
+  "nino12_fuerte": 50,
   "nino34_muy_fuerte": 20
  },
  {
   "mes": "2027-04",
   "etiqueta": "Abr",
-  "nino12_extraordinario": 33,
-  "nino12_fuerte": 40,
-  "nino34_muy_fuerte": 5
+  "nino12_extraordinario": 36,
+  "nino12_fuerte": 38,
+  "nino34_muy_fuerte": 3
  },
  {
   "mes": "2027-05",
   "etiqueta": "May",
-  "nino12_extraordinario": 31,
+  "nino12_extraordinario": 33,
   "nino12_fuerte": 35,
   "nino34_muy_fuerte": 0
  },
@@ -60,6 +53,13 @@
   "etiqueta": "Ago",
   "nino12_extraordinario": 1,
   "nino12_fuerte": 8,
+  "nino34_muy_fuerte": 0
+ },
+ {
+  "mes": "2027-09",
+  "etiqueta": "Sep",
+  "nino12_extraordinario": 0,
+  "nino12_fuerte": 5,
   "nino34_muy_fuerte": 0
  }
 ]

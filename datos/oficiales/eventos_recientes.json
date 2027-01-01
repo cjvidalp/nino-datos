@@ -1,5 +1,107 @@
 [
  {
+  "fecha": "2027-01-01",
+  "departamento": "Tumbes",
+  "hecho": "Dos vuelos humanitarios gratuitos en la ruta Piura–Tumbes–Piura (MTC-DGAC con LATAM) movilizaron a 267 pasajeros (117 desde Piura y 150 desde Tumbes) que necesitaban desplazarse entre ambas regiones por las emergencias en el norte. En Tumbes la demanda superó los asientos; el MTC coordina otro vuelo para el 2 ene.",
+  "fuente": "MTC, nota de prensa (gob.pe, 1 ene 2027, 16:00 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "Piura",
+  "hecho": "Inundaciones y acumulación de agua en ocho sectores de la ciudad de Piura tras las intensas lluvias de la noche del 30 dic y la madrugada del 31 dic: la Sección de Salvataje de la PNP auxilió y evacuó a aproximadamente 250 personas.",
+  "fuente": "Mininter, nota de prensa (gob.pe, 31 dic 2026, 11:55 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "Lima",
+  "hecho": "Huaico por la activación de la quebrada Cahua alcanzó el puente Cahua (distrito de Manas, provincia de Cajatambo), tramo Pativilca–Pamplona: tránsito interrumpido. La nota no indica la hora del huaico.",
+  "fuente": "MTC-Provías Nacional, nota de prensa (gob.pe, 31 dic 2026, 11:08 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "Piura",
+  "hecho": "Acumulación de agua en las inmediaciones del aeropuerto de Piura tras las lluvias de las últimas horas: el MTC desplegó siete motobombas. El aeropuerto sigue operando con normalidad.",
+  "fuente": "MTC, nota de prensa (gob.pe, 31 dic 2026, 10:17 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "San Martín",
+  "hecho": "Puente modular Crisnejas (km 305+300, tramo Huacrachuco–Uchiza, PE-12A): pérdida de la plataforma de acceso por las intensas lluvias. Pase restringido para vehículos livianos; carga pesada por un pase provisional en el cauce del río. Puente Esperanza con asentamiento de un estribo.",
+  "fuente": "MTC-Provías Nacional, nota de prensa (gob.pe, 31 dic 2026, 14:51 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "Arequipa",
+  "hecho": "El MTC liberó el bloqueo de la carretera en el tramo Ocoña–La Planchada (km 763+500) para vehículos livianos varados. Quebrada Honda sigue como el punto más crítico, con tres frentes que requieren voladura.",
+  "fuente": "MTC, nota de prensa (gob.pe, 31 dic 2026, 14:35 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "La Libertad",
+  "hecho": "El INDECI entregó 5 toneladas de bienes de ayuda humanitaria alimentarios (200 canastas y 1000 botellas de agua de 3 litros) para las familias damnificadas y afectadas por la inundación del 27 dic en el distrito de Chicama.",
+  "fuente": "INDECI, Nota de prensa N.° 338-2026-INDECI (gob.pe, 31 dic 2026, 14:43 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "Moquegua",
+  "hecho": "Daños estructurales en la plataforma asfáltica de la carretera Costanera Norte, km 222+500 (sector Fundición Ilo, distrito de Pacocha), con riesgo de hundimiento y colapso del carril derecho: se restringe la carga pesada y se mantiene pase restringido de vehículos menores. La nota no indica la causa.",
+  "fuente": "MTC-Provías Nacional, nota de prensa (gob.pe, 31 dic 2026, 15:04 h)"
+ },
+ {
+  "fecha": "2026-12-30",
+  "departamento": "Lambayeque",
+  "hecho": "Erosión y socavación de la plataforma en el badén Juana Ríos (km 63+400 al km 63+600, tramo Pátapo–Chongoyape) por el incremento del caudal: tránsito interrumpido para vehículos menores y livianos. Fecha de la nota; no indica cuándo empezó el daño.",
+  "fuente": "MTC-Provías Nacional, nota de prensa (gob.pe, 30 dic 2026, 11:27 h)"
+ },
+ {
+  "fecha": "2026-12-30",
+  "departamento": "Nacional",
+  "hecho": "ENFEN, Comunicado Oficial N.° 23-2026 (Alerta de El Niño Costero): el calentamiento del mar frente a la costa sigue superando los registros históricos. El Niño costero alcanzaría en el verano una intensidad superior a la de otros eventos extraordinarios; desde abril variaría de extraordinario a fuerte y terminaría entre julio y agosto de 2027. Niño 3.4 seguiría muy fuerte hasta enero y fuerte en febrero. Prevé lluvias muy superiores a lo normal en gran parte de la vertiente occidental, con nuevos récords próximos a los 300 mm en la costa norte, y temperaturas próximas a 40 °C de día en la costa norte. Próximo comunicado: viernes 15 ene 2027.",
+  "fuente": "ENFEN, Comunicado Oficial N.° 23-2026 (30 dic 2026)"
+ },
+ {
+  "fecha": "2026-12-30",
+  "departamento": "Tumbes",
+  "hecho": "El INDECI movilizó por vía marítima (B.A.P. Tacna) más de 52 toneladas de bienes de ayuda humanitaria y donaciones al almacén de su Dirección Desconcentrada en Tumbes, por las emergencias de las lluvias intensas: 2000 canastas con alimentos, 3000 calaminas, 2500 sábanas de bramante, 10000 sacos terreros, 200 carretillas y 5000 mosquiteros, más 5000 botellas de agua de 3 litros donadas por el sector privado. La nota no da cifras de daños; la fecha es la de la nota.",
+  "fuente": "INDECI, Nota de prensa N.° 337-2026-INDECI (gob.pe, 30 dic 2026, 8:56 h)"
+ },
+ {
+  "fecha": "2026-12-30",
+  "departamento": "Huánuco",
+  "hecho": "Las lluvias recientes subieron el caudal de los ríos Huallaga y Pachitea; se reportaron inundaciones en algunas parcelas agrícolas del distrito de José Crespo y Castillo (provincia de Leoncio Prado), con riesgo de pérdidas en cacao. Sin cifra de hectáreas; la fecha es la de la nota.",
+  "fuente": "SENAMHI-MINAM, nota de prensa (gob.pe, 30 dic 2026, 17:10 h)"
+ },
+ {
+  "fecha": "2026-12-29",
+  "departamento": "Pasco",
+  "hecho": "Derrumbes por las intensas lluvias desde el 28 dic interrumpieron la carretera Oxapampa–Pozuzo (PE-5NA; sectores Purumayo, km 72+800, y Dos de Mayo, km 92+100); tránsito restablecido el 29 dic a las 16:00 h. En el km 167+320 (sector Andaluz, tramo Pozuzo–Codo del Pozuzo) las lluvias causaron pérdida de plataforma el 29 dic: tránsito interrumpido.",
+  "fuente": "MTC-Provías Nacional, nota de prensa (gob.pe, 30 dic 2026, 12:10 h)"
+ },
+ {
+  "fecha": "2026-12-29",
+  "departamento": "Lambayeque",
+  "hecho": "La crecida del río Querpón provocó el colapso de un tramo de la carretera Olmos–Piura (km 130) e interrumpió el tránsito entre Lambayeque y Piura. El 29 dic se habilitó un pase provisional restringido, por turnos. La nota no indica la fecha del colapso.",
+  "fuente": "MTC, nota de prensa (gob.pe, 29 dic 2026, 12:49 h)"
+ },
+ {
+  "fecha": "2026-12-29",
+  "departamento": "Tacna",
+  "hecho": "Colapso de la plataforma de la vía Costanera en el km 99 (distrito de Ite), que une Ilo y Tacna. El 30 dic el MTC habilitó una vía alterna de 1,2 km para vehículos menores; prevé instalar un puente modular en 30 a 45 días. La nota del 29 dic no da la hora del colapso.",
+  "fuente": "MTC-Provías Nacional, notas de prensa (gob.pe, 29 dic 2026, 12:11 h, y 30 dic 2026, 16:00 h)"
+ },
+ {
+  "fecha": "2026-12-29",
+  "departamento": "Piura",
+  "hecho": "Colapso del puente Pariñas en el km 1097+300 de la Panamericana Norte (PE-1N), tramo Sullana–Talara, por la activación de una quebrada tras lluvias intensas: tránsito interrumpido. En el sector Santa Lucía (km 1082+830) el tránsito quedó restringido a un carril por pérdida de plataforma por erosión y socavación.",
+  "fuente": "MTC-Provías Nacional, nota de prensa (gob.pe, 29 dic 2026, 12:31 h)"
+ },
+ {
+  "fecha": "2026-12-29",
+  "departamento": "Piura",
+  "hecho": "El río Piura registró 1919,63 m³/s en la estación hidrológica Puente Eguiguren, en el umbral rojo (reporte del 29 dic, 20:00 h).",
+  "fuente": "Prensa que cita al INDECI: Gestión, nota en vivo (30 dic 2026, entrada de las 21:31 h)"
+ },
+ {
   "fecha": "2026-12-29",
   "departamento": "La Libertad",
   "hecho": "El INDECI envía al Gobierno Regional de La Libertad donaciones del sector privado (Hombro a Hombro) para la población afectada por las lluvias intensas en el distrito de Chicama: 200 canastas de alimentos y 3000 botellas de agua de 3 litros, por vía terrestre con apoyo del PMA. La nota no da cifras de daños; la fecha es la de la nota.",
