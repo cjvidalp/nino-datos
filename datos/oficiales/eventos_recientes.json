@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2027-01-01",
+  "departamento": "Tumbes",
+  "hecho": "Dos vuelos humanitarios gratuitos en la ruta Piura–Tumbes–Piura (MTC-DGAC con LATAM) movilizaron a 267 pasajeros (117 desde Piura y 150 desde Tumbes) que necesitaban desplazarse entre ambas regiones por las emergencias en el norte. En Tumbes la demanda superó los asientos; el MTC coordina otro vuelo para el 2 ene.",
+  "fuente": "MTC, nota de prensa (gob.pe, 1 ene 2027, 16:00 h)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "departamento": "Piura",
+  "hecho": "Inundaciones y acumulación de agua en ocho sectores de la ciudad de Piura tras las intensas lluvias de la noche del 30 dic y la madrugada del 31 dic: la Sección de Salvataje de la PNP auxilió y evacuó a aproximadamente 250 personas.",
+  "fuente": "Mininter, nota de prensa (gob.pe, 31 dic 2026, 11:55 h)"
+ },
+ {
   "fecha": "2026-12-31",
   "departamento": "Lima",
   "hecho": "Huaico por la activación de la quebrada Cahua alcanzó el puente Cahua (distrito de Manas, provincia de Cajatambo), tramo Pativilca–Pamplona: tránsito interrumpido. La nota no indica la hora del huaico.",
@@ -37,6 +49,12 @@
  },
  {
   "fecha": "2026-12-30",
+  "departamento": "Lambayeque",
+  "hecho": "Erosión y socavación de la plataforma en el badén Juana Ríos (km 63+400 al km 63+600, tramo Pátapo–Chongoyape) por el incremento del caudal: tránsito interrumpido para vehículos menores y livianos. Fecha de la nota; no indica cuándo empezó el daño.",
+  "fuente": "MTC-Provías Nacional, nota de prensa (gob.pe, 30 dic 2026, 11:27 h)"
+ },
+ {
+  "fecha": "2026-12-30",
   "departamento": "Nacional",
   "hecho": "ENFEN, Comunicado Oficial N.° 23-2026 (Alerta de El Niño Costero): el calentamiento del mar frente a la costa sigue superando los registros históricos. El Niño costero alcanzaría en el verano una intensidad superior a la de otros eventos extraordinarios; desde abril variaría de extraordinario a fuerte y terminaría entre julio y agosto de 2027. Niño 3.4 seguiría muy fuerte hasta enero y fuerte en febrero. Prevé lluvias muy superiores a lo normal en gran parte de la vertiente occidental, con nuevos récords próximos a los 300 mm en la costa norte, y temperaturas próximas a 40 °C de día en la costa norte. Próximo comunicado: viernes 15 ene 2027.",
   "fuente": "ENFEN, Comunicado Oficial N.° 23-2026 (30 dic 2026)"
@@ -52,6 +70,18 @@
   "departamento": "Huánuco",
   "hecho": "Las lluvias recientes subieron el caudal de los ríos Huallaga y Pachitea; se reportaron inundaciones en algunas parcelas agrícolas del distrito de José Crespo y Castillo (provincia de Leoncio Prado), con riesgo de pérdidas en cacao. Sin cifra de hectáreas; la fecha es la de la nota.",
   "fuente": "SENAMHI-MINAM, nota de prensa (gob.pe, 30 dic 2026, 17:10 h)"
+ },
+ {
+  "fecha": "2026-12-29",
+  "departamento": "Pasco",
+  "hecho": "Derrumbes por las intensas lluvias desde el 28 dic interrumpieron la carretera Oxapampa–Pozuzo (PE-5NA; sectores Purumayo, km 72+800, y Dos de Mayo, km 92+100); tránsito restablecido el 29 dic a las 16:00 h. En el km 167+320 (sector Andaluz, tramo Pozuzo–Codo del Pozuzo) las lluvias causaron pérdida de plataforma el 29 dic: tránsito interrumpido.",
+  "fuente": "MTC-Provías Nacional, nota de prensa (gob.pe, 30 dic 2026, 12:10 h)"
+ },
+ {
+  "fecha": "2026-12-29",
+  "departamento": "Lambayeque",
+  "hecho": "La crecida del río Querpón provocó el colapso de un tramo de la carretera Olmos–Piura (km 130) e interrumpió el tránsito entre Lambayeque y Piura. El 29 dic se habilitó un pase provisional restringido, por turnos. La nota no indica la fecha del colapso.",
+  "fuente": "MTC, nota de prensa (gob.pe, 29 dic 2026, 12:49 h)"
  },
  {
   "fecha": "2026-12-29",
